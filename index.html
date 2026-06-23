@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Кристиан и Екатерина — 22 августа</title>
+    <meta
+      name="description"
+      content="Приглашение на свадьбу Кристиана и Екатерины — 22 августа, 17:00."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@200;300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --background: #fbfaf7;
+        --paper: #f6f1ea;
+        --ink: #4b4037;
+        --muted: #817369;
+        --line: #ddd2c7;
+        --card: rgba(255, 252, 247, 0.72);
+        --font-main: Inter, sans-serif;
+        --font-accent: "Cormorant Garamond", serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background:
+          url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.55 0 0 0 0 0.5 0 0 0 0 0.45 0 0 0 0.055 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+          var(--background);
+        color: var(--ink);
+        font-family: var(--font-main);
+        font-weight: 300;
+        letter-spacing: 0.01em;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .section {
+        padding: 96px 24px;
+      }
+
+      .wrap {
+        width: min(1120px, 100%);
+        margin: 0 auto;
+      }
+
+      .narrow {
+        width: min(720px, 100%);
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .eyebrow {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.7rem;
+        letter-spacing: 0.34em;
+        text-transform: uppercase;
+      }
+
+      .serif {
+        font-family: var(--font-accent);
+        font-weight: 300;
+      }
+
+      .rule {
+        width: 48px;
+        height: 1px;
+        margin: 30px auto 0;
+        background: var(--line);
+      }
+
+      .hero {
+        min-height: 100svh;
+        width: min(1180px, 100%);
+        display: grid;
+        grid-template-columns: minmax(0, 0.95fr) minmax(280px, 0.72fr);
+        align-items: center;
+        gap: clamp(44px, 7vw, 96px);
+        margin: 0 auto;
+        padding: 64px 32px 72px;
+      }
+
+      .hero-frame {
+        position: relative;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+      }
+
+      .hero-photo {
+        width: auto;
+        max-width: 100%;
+        height: auto;
+        max-height: 78svh;
+        margin: 0 auto;
+        object-fit: contain;
+      }
+
+      .hero-copy {
+        position: relative;
+        width: min(560px, 100%);
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: clamp(18px, 2vw, 26px);
+        color: #5a4637;
+        text-align: left;
+        z-index: 2;
+      }
+
+      .hero-copy .eyebrow,
+      .hero-copy h1,
+      .hero-copy p,
+      .hero-copy .date-line {
+        margin: 0;
+      }
+
+      h1 {
+        max-width: 9ch;
+        font-size: clamp(4.2rem, 8.4vw, 7.1rem);
+        line-height: 0.86;
+      }
+
+      .amp {
+        display: inline-block;
+        margin: 0 0.24em;
+        color: #5a4637;
+      }
+
+      .hero-text {
+        max-width: 430px;
+        color: #5a4637;
+        font-size: clamp(1.25rem, 2.4vw, 1.7rem);
+        font-style: italic;
+        line-height: 1.45;
+      }
+
+      .date-line {
+        display: inline-flex;
+        align-items: center;
+        gap: 24px;
+        color: #5a4637;
+        font-size: clamp(1.8rem, 2.8vw, 2.45rem);
+      }
+
+      .date-line span:nth-child(2) {
+        width: 1px;
+        height: 22px;
+        background: #5a4637;
+      }
+
+      .intro {
+        font-size: clamp(1.7rem, 4vw, 2.35rem);
+        line-height: 1.45;
+      }
+
+      .body-text {
+        color: var(--muted);
+        font-size: 1.08rem;
+        line-height: 1.9;
+      }
+
+      .details {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-top: 56px;
+      }
+
+      .detail {
+        border: 1px solid rgba(221, 210, 199, 0.78);
+        background: var(--card);
+        padding: 48px 28px;
+        text-align: center;
+      }
+
+      .detail strong {
+        display: block;
+        margin-top: 22px;
+        font-family: var(--font-accent);
+        font-size: clamp(2rem, 4vw, 2.8rem);
+        font-weight: 300;
+      }
+
+      .detail small {
+        display: block;
+        margin-top: 8px;
+        color: var(--muted);
+        font-size: 0.95rem;
+        font-style: italic;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 52px;
+        margin-top: 48px;
+        border: 1px solid rgba(75, 64, 55, 0.45);
+        padding: 0 34px;
+        color: var(--ink);
+        font-size: 0.72rem;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        transition: background 180ms ease, color 180ms ease;
+      }
+
+      .button:hover {
+        background: var(--ink);
+        color: var(--background);
+      }
+
+      .photo-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px;
+        align-items: start;
+      }
+
+      .photo-frame {
+        background: var(--paper);
+        margin: 0;
+      }
+
+      .photo-frame.offset {
+        margin-top: 0;
+      }
+
+      .photo-frame img,
+      .wide-photo img,
+      .normal-photo img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+      }
+
+      .countdown {
+        text-align: center;
+      }
+
+      .countdown-title {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.78rem;
+        letter-spacing: 0.28em;
+        text-transform: uppercase;
+      }
+
+      .countdown-row {
+        display: flex;
+        align-items: end;
+        justify-content: center;
+        gap: clamp(14px, 3vw, 28px);
+        margin-top: 28px;
+        color: var(--ink);
+      }
+
+      .countdown-item {
+        min-width: 72px;
+      }
+
+      .countdown-value {
+        display: block;
+        font-family: var(--font-accent);
+        font-size: clamp(2.6rem, 7vw, 5rem);
+        line-height: 0.9;
+      }
+
+      .countdown-label {
+        display: block;
+        margin-top: 12px;
+        color: var(--muted);
+        font-size: 0.72rem;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+      }
+
+      .countdown-separator {
+        padding-bottom: 27px;
+        color: var(--muted);
+        font-family: var(--font-accent);
+        font-size: clamp(1.6rem, 4vw, 3rem);
+        line-height: 1;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(280px, 0.86fr);
+        gap: 64px;
+        align-items: center;
+      }
+
+      .wide-photo {
+        width: min(960px, 100%);
+        margin: 0 auto;
+        background: var(--paper);
+      }
+
+      .normal-photo {
+        width: min(520px, 100%);
+        margin: 56px auto 0;
+        background: var(--paper);
+      }
+
+      .form-card {
+        margin-top: 52px;
+        border: 1px solid rgba(221, 210, 199, 0.82);
+        background: var(--card);
+        padding: clamp(32px, 6vw, 60px);
+      }
+
+      label {
+        display: block;
+      }
+
+      .field-label {
+        display: block;
+        color: var(--muted);
+        font-size: 0.68rem;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+      }
+
+      input[type="text"],
+      textarea {
+        width: 100%;
+        margin-top: 10px;
+        border: 0;
+        border-bottom: 1px solid var(--line);
+        border-radius: 0;
+        background: transparent;
+        padding: 12px 0;
+        color: var(--ink);
+        font: inherit;
+        outline: 0;
+      }
+
+      input[type="text"]:focus,
+      textarea:focus {
+        border-bottom-color: var(--ink);
+      }
+
+      textarea {
+        resize: vertical;
+      }
+
+      .choices {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        margin-top: 16px;
+      }
+
+      .choice input {
+        position: absolute;
+        opacity: 0;
+      }
+
+      .choice span {
+        display: block;
+        border: 1px solid var(--line);
+        padding: 16px;
+        color: var(--muted);
+        text-align: center;
+        font-family: var(--font-accent);
+        font-size: 1.35rem;
+      }
+
+      .choice input:checked + span {
+        border-color: var(--ink);
+        background: var(--ink);
+        color: var(--background);
+      }
+
+      .form-grid {
+        display: grid;
+        gap: 34px;
+      }
+
+      .thanks {
+        display: none;
+        text-align: center;
+      }
+
+      .thanks.is-visible {
+        display: block;
+      }
+
+      .thanks p:first-child {
+        margin: 28px 0 0;
+        font-size: clamp(1.7rem, 4vw, 2.3rem);
+      }
+
+      .footer {
+        padding: 96px 24px 112px;
+        text-align: center;
+      }
+
+      .footer h2 {
+        margin: 34px 0 0;
+        font-size: clamp(3.2rem, 9vw, 6.5rem);
+        line-height: 0.98;
+      }
+
+      .footer .date {
+        margin-top: 36px;
+        color: var(--muted);
+        font-size: 1.6rem;
+      }
+
+      .fade-in {
+        opacity: 0;
+        transform: translateY(18px);
+        transition: opacity 900ms ease, transform 900ms ease;
+      }
+
+      .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (max-width: 760px) {
+        .section {
+          padding: 76px 20px;
+        }
+
+        .hero {
+          grid-template-columns: 1fr;
+          gap: 30px;
+          padding: 46px 20px 54px;
+        }
+
+        .hero-photo {
+          max-height: none;
+        }
+
+        .hero-copy {
+          width: min(420px, 100%);
+          align-items: center;
+          gap: 14px;
+          text-align: center;
+        }
+
+        .hero-copy .eyebrow,
+        .hero-copy h1,
+        .hero-copy .date-line {
+          width: 100%;
+          justify-content: center;
+          text-align: center;
+        }
+
+        h1 {
+          max-width: 8.5ch;
+          font-size: clamp(2.7rem, 11.5vw, 3.75rem);
+          text-align: center;
+          margin-inline: auto;
+        }
+
+        .hero-text {
+          max-width: 330px;
+          font-size: clamp(1.08rem, 4.7vw, 1.35rem);
+        }
+
+        .date-line {
+          gap: 12px;
+          font-size: clamp(1.35rem, 5.8vw, 1.7rem);
+        }
+
+        .details,
+        .photo-grid,
+        .split {
+          grid-template-columns: 1fr;
+        }
+
+        .photo-frame.offset {
+          margin-top: 0;
+        }
+
+        .split {
+          gap: 42px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow fade-in">Приглашение на свадьбу</p>
+          <h1 class="serif fade-in">Кристиан <span class="amp">&amp;</span> Екатерина</h1>
+          <div class="date-line serif fade-in">
+            <span>22 августа</span>
+            <span aria-hidden="true"></span>
+            <span>17:00</span>
+          </div>
+        </div>
+        <div class="hero-frame">
+          <img
+            class="hero-photo fade-in"
+            src="assets/hero.jpg"
+            alt="Кристиан и Екатерина"
+          />
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="narrow">
+          <p class="eyebrow fade-in">Дорогие гости</p>
+          <div class="rule fade-in"></div>
+          <p class="intro serif fade-in">
+            С большой радостью приглашаем вас разделить с нами день, который
+            станет началом нашей новой семейной главы.
+          </p>
+          <p class="body-text fade-in">
+            Мы будем счастливы провести этот вечер рядом с самыми близкими людьми —
+            в атмосфере любви, тепла, искренних эмоций и красивых воспоминаний.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <figure class="wide-photo fade-in">
+            <img
+              src="assets/couple-sky.jpg"
+              alt="Кристиан и Екатерина"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="narrow">
+            <p class="eyebrow fade-in">Детали дня</p>
+            <h2 class="serif fade-in" style="font-size: clamp(2.7rem, 6vw, 4rem); margin: 22px 0 0;">
+              Когда и где
+            </h2>
+          </div>
+          <div class="details">
+            <div class="detail fade-in">
+              <p class="eyebrow">Дата</p>
+              <strong>22 августа</strong>
+              <small>2026</small>
+            </div>
+            <div class="detail fade-in">
+              <p class="eyebrow">Время</p>
+              <strong>17:00</strong>
+              <small>Сбор гостей</small>
+            </div>
+            <div class="detail fade-in">
+              <p class="eyebrow">Место</p>
+              <strong>«Городок»</strong>
+              <small>Зал «Лофт»</small>
+            </div>
+          </div>
+          <div style="text-align: center;">
+            <a
+              class="button fade-in"
+              href="https://www.google.com/maps/place/городок+37+ресторан/data=!4m2!3m1!1s0x414d11f37f07ee7d:0xdb3f5ed462a0e22f?sa=X&ved=1t:242&ictx=111"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Открыть карту
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <figure class="wide-photo fade-in">
+            <img
+              src="assets/couple-vineyard.jpg"
+              alt="Кристиан и Екатерина на винограднике"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap countdown fade-in">
+          <p class="countdown-title">До нашего дня осталось</p>
+          <div class="countdown-row" aria-label="Обратный отсчёт до свадьбы">
+            <div class="countdown-item">
+              <span class="countdown-value" data-countdown="days">00</span>
+              <span class="countdown-label">Дней</span>
+            </div>
+            <span class="countdown-separator" aria-hidden="true">·</span>
+            <div class="countdown-item">
+              <span class="countdown-value" data-countdown="hours">00</span>
+              <span class="countdown-label">Часов</span>
+            </div>
+            <span class="countdown-separator" aria-hidden="true">·</span>
+            <div class="countdown-item">
+              <span class="countdown-value" data-countdown="minutes">00</span>
+              <span class="countdown-label">Минут</span>
+            </div>
+            <span class="countdown-separator" aria-hidden="true">·</span>
+            <div class="countdown-item">
+              <span class="countdown-value" data-countdown="seconds">00</span>
+              <span class="countdown-label">Секунд</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <figure class="wide-photo fade-in">
+            <img
+              src="assets/shoes.jpg"
+              alt="Свадебные детали"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="narrow">
+          <div class="fade-in" style="text-align: center;">
+            <p class="eyebrow">Дресс-код</p>
+            <h2 class="serif" style="font-size: clamp(2.7rem, 6vw, 4rem); margin: 22px 0 0;">
+              Дресс-кода нет
+            </h2>
+            <div class="rule"></div>
+            <p class="body-text">
+              Выбирайте образ, в котором вам легко, красиво и свободно танцевать
+              до самого тёплого финала вечера.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <figure class="wide-photo fade-in">
+            <img
+              src="assets/truck.jpg"
+              alt="Праздничная атмосфера"
+            />
+          </figure>
+        </div>
+        <div class="narrow" style="margin-top: 58px;">
+          <p class="eyebrow fade-in">Что взять с собой</p>
+          <p class="intro serif fade-in">
+            Хорошее настроение, тёплые пожелания и готовность праздновать этот
+            день вместе с нами.
+          </p>
+        </div>
+        <div class="wrap" style="margin-top: 58px;">
+          <figure class="wide-photo fade-in">
+            <img
+              src="assets/sunset.jpg"
+              alt="Закат"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="narrow">
+          <p class="eyebrow fade-in">RSVP</p>
+          <h2 class="serif fade-in" style="font-size: clamp(2.7rem, 6vw, 4rem); margin: 22px 0 0;">
+            Вы будете с нами?
+          </h2>
+          <p class="body-text fade-in">
+            Пожалуйста, подтвердите своё присутствие, чтобы мы могли подготовить
+            этот день для каждого гостя.
+          </p>
+
+          <div class="form-card fade-in">
+            <form
+              id="rsvp-form"
+              class="form-grid"
+              action="https://formsubmit.co/ac20vakarciuc.ecaterina@gmail.com"
+              method="POST"
+              target="hidden-submit"
+            >
+              <input type="hidden" name="_subject" value="RSVP: Кристиан и Екатерина" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="text" name="_honey" style="display: none;" tabindex="-1" autocomplete="off" />
+
+              <label>
+                <span class="field-label">Имя и фамилия</span>
+                <input required maxlength="120" name="Имя и фамилия" type="text" />
+              </label>
+
+              <div>
+                <p class="field-label">Будете ли вы присутствовать?</p>
+                <div class="choices">
+                  <label class="choice">
+                    <input type="radio" name="Будет присутствовать" value="Да" required checked />
+                    <span>Да</span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="Будет присутствовать" value="Нет" required />
+                    <span>Нет</span>
+                  </label>
+                </div>
+              </div>
+
+              <label>
+                <span class="field-label">Комментарий или пожелания</span>
+                <textarea name="Комментарий или пожелания" rows="3" maxlength="600"></textarea>
+              </label>
+
+              <div style="text-align: center;">
+                <button class="button" type="submit" style="background: transparent; cursor: pointer;">
+                  Подтвердить
+                </button>
+              </div>
+            </form>
+
+            <div id="thanks" class="thanks">
+              <div class="rule"></div>
+              <p class="serif">Спасибо за ваш ответ.</p>
+              <p class="body-text">Мы будем счастливы разделить этот день вместе с вами.</p>
+            </div>
+            <iframe name="hidden-submit" title="Отправка RSVP" style="display: none;"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="footer">
+        <div class="wrap">
+          <figure class="wide-photo footer-photo fade-in">
+            <img
+              src="assets/couple-bw.jpg"
+              alt="Кристиан и Екатерина"
+            />
+          </figure>
+          <p class="eyebrow fade-in" style="margin-top: 42px;">С любовью</p>
+          <div class="rule fade-in"></div>
+          <h2 class="serif fade-in">Кристиан<br /><span style="font-style: italic;">и</span><br />Екатерина</h2>
+          <p class="date serif fade-in">22 августа</p>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
+      );
+
+      document.querySelectorAll(".fade-in").forEach((element) => observer.observe(element));
+
+      const form = document.querySelector("#rsvp-form");
+      const thanks = document.querySelector("#thanks");
+      form.addEventListener("submit", () => {
+        window.setTimeout(() => {
+          form.style.display = "none";
+          thanks.classList.add("is-visible");
+        }, 700);
+      });
+
+      const weddingDate = new Date("2026-08-22T17:00:00+03:00").getTime();
+      const countdownValues = {
+        days: document.querySelector('[data-countdown="days"]'),
+        hours: document.querySelector('[data-countdown="hours"]'),
+        minutes: document.querySelector('[data-countdown="minutes"]'),
+        seconds: document.querySelector('[data-countdown="seconds"]'),
+      };
+
+      function updateCountdown() {
+        const distance = Math.max(0, weddingDate - Date.now());
+        const secondsTotal = Math.floor(distance / 1000);
+        const days = Math.floor(secondsTotal / 86400);
+        const hours = Math.floor((secondsTotal % 86400) / 3600);
+        const minutes = Math.floor((secondsTotal % 3600) / 60);
+        const seconds = secondsTotal % 60;
+
+        countdownValues.days.textContent = String(days).padStart(2, "0");
+        countdownValues.hours.textContent = String(hours).padStart(2, "0");
+        countdownValues.minutes.textContent = String(minutes).padStart(2, "0");
+        countdownValues.seconds.textContent = String(seconds).padStart(2, "0");
+      }
+
+      updateCountdown();
+      window.setInterval(updateCountdown, 1000);
+    </script>
+  </body>
+</html>
